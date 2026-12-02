@@ -1,0 +1,62 @@
+name: Refresh portable CAD viewer
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'exports/**'
+      - 'references/**'
+      - 'cad/**'
+      - 'previews/**'
+      - '.github/workflows/portable-viewer.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: portable-viewer-main
+  cancel-in-progress: false
+
+jobs:
+  build-viewer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install canonical CAD viewer
+        run: python -m pip install 'git+https://github.com/Cdaprod/cad-toolbox.git@main'
+      - name: Regenerate standalone viewer
+        run: cad viewer build . --output viewer/index.html --max-file-mb 32 --max-total-mb 30
+      - name: Verify authoritative top and bottom are embedded
+        run: |
+          python - <<'PY'
+          import json
+          import re
+          from pathlib import Path
+          html = Path('viewer/index.html').read_text()
+          blob = re.search(r'<script id="embedded-data" type="application/json">(.*?)</script>', html, re.S)
+          assert blob, 'Portable HTML is missing an embedded manifest'
+          entries = {entry['path']: entry for entry in json.loads(blob.group(1))['files']}
+          for filename in ('exports/doesbot_enclosure_top.stl', 'exports/doesbot_enclosure_bottom.stl'):
+              assert filename in entries, f'Missing indexed geometry: {filename}'
+              assert entries[filename].get('base64') or entries[filename].get('ref'), (
+                  f'{filename} omitted: {entries[filename].get("unavailable_reason")}'
+              )
+          print('Offline viewer includes the authoritative top and bottom meshes.')
+          PY
+      - name: Commit generated standalone HTML only when changed
+        run: |
+          if git diff --quiet -- viewer/index.html; then
+            echo 'Portable viewer is up to date.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add viewer/index.html
+          git commit -m 'build(viewer): refresh self-contained offline CAD previews'
+          git push
