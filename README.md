@@ -40,6 +40,10 @@ Open the project with FreeCAD 1.1.x. The latest checkpoint is already consolidat
 
 ## Portable offline CAD viewer (iPhone / Working Copy)
 
+[![Doesbot V24 lid preview — open portable CAD viewer](previews/lid-top.png)](viewer/index.html)
+
+*Select the preview to locate the standalone interactive viewer.*
+
 Open [`viewer/index.html`](viewer/index.html) in Working Copy's HTML preview. The entire browser application, rendering engine, repository file index, and any embedded model payloads are contained in this **one HTML file**. Copy it anywhere; no neighboring files, server, CDN, or JavaScript packages are required for embedded previews.
 
 The browser supports touch orbit/zoom, STL/3MF/OBJ/PLY/GLB, and embedded FreeCAD thumbnails. **Subtle ‹ / › controls inside the viewport** cycle through the filtered file list, with a position counter and fullscreen button; left/right keyboard arrows work on desktop. PNG/JPEG/WebP/GIF/SVG/BMP/AVIF previews support pinch-to-zoom, pan, double-tap zoom, and swipe-to-change when unzoomed. GPU rendering is paused when inspecting images. Simple ASCII DXF geometry (LINE/CIRCLE/ARC/LWPOLYLINE/POINT) renders as 2D SVG; unsupported CAD entities are reported. For STEP/IGES, the viewer uses an existing same-stem mesh export as a *visual proxy*; it does not parse B-rep solids directly. Native FCStd parameters cannot be edited or rendered as a full parametric CAD assembly in a web browser. An entry may be indexed without embedded content; select its original with **Open files** if the embedding budget is exhausted.
