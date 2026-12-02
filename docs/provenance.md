@@ -15,7 +15,7 @@ The stencil is an editable Part Common of the PCB solid and a 0.40 mm envelope. 
 - [`Cdaprod/procedural-voronoi-mesh`](https://github.com/Cdaprod/procedural-voronoi-mesh) contains the reusable deterministic surface generator and historical Doesbot example, not the authoritative enclosure assembly.
 - [`Cdaprod/cad-toolbox`](https://github.com/Cdaprod/cad-toolbox) contains older Doesbot OpenSCAD exports and is explicitly non-authoritative for this geometry.
 
-The permanent synchronized local project is `/Users/davidcannan/Projects/doesbot-cnc-enclosure`. Original workspaces and backups have been left in place. This repository stores the selected V24 checkpoint and stable working filename; it does not replace historical source files.
+The permanent synchronized local project is ``$HOME/Projects/doesbot-cnc-enclosure``. Original workspaces and backups have been left in place. This repository stores the selected V24 checkpoint and stable working filename; it does not replace historical source files.
 
 ## Export limits and validation
 

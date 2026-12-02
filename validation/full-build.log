@@ -19,14 +19,14 @@ bl_ext.blender_org.CAD_Sketcher.handlers:{DEBUG}: Append <undo_post> builtin han
   - on_undo_redo
 bl_ext.blender_org.CAD_Sketcher.handlers:{DEBUG}: Append <redo_post> builtin handlers: 
   - on_undo_redo
-/Users/davidcannan/Documents/Codex/2026-11-09/files-mentioned-by-the-user-codex/outputs/V005_Recovery/agent1_freecad/V24_Mechanical_Reconciliation/doesbot-cnc-enclosure-v24-completion/scripts/render.py:16: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+./scripts/render.py:16: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
   scene.world.use_nodes=True
-/Users/davidcannan/Documents/Codex/2026-11-09/files-mentioned-by-the-user-codex/outputs/V005_Recovery/agent1_freecad/V24_Mechanical_Reconciliation/doesbot-cnc-enclosure-v24-completion/scripts/render.py:23: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+./scripts/render.py:23: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
   m=bpy.data.materials.new(name); m.diffuse_color=(*color,alpha); m.use_nodes=True
-00:02.751  render           | Saved: '/Users/davidcannan/Documents/Codex/2026-11-09/files-mentioned-by-the-user-codex/outputs/V005_Recovery/agent1_freecad/V24_Mechanical_Reconciliation/doesbot-cnc-enclosure-v24-completion/previews/closed-assembly.png'
-00:04.276  render           | Saved: '/Users/davidcannan/Documents/Codex/2026-11-09/files-mentioned-by-the-user-codex/outputs/V005_Recovery/agent1_freecad/V24_Mechanical_Reconciliation/doesbot-cnc-enclosure-v24-completion/previews/exploded-assembly.png'
-00:06.451  render           | Saved: '/Users/davidcannan/Documents/Codex/2026-11-09/files-mentioned-by-the-user-codex/outputs/V005_Recovery/agent1_freecad/V24_Mechanical_Reconciliation/doesbot-cnc-enclosure-v24-completion/previews/lid-top.png'
-00:07.711  render           | Saved: '/Users/davidcannan/Documents/Codex/2026-11-09/files-mentioned-by-the-user-codex/outputs/V005_Recovery/agent1_freecad/V24_Mechanical_Reconciliation/doesbot-cnc-enclosure-v24-completion/previews/lid-underside.png'
+00:02.751  render           | Saved: './previews/closed-assembly.png'
+00:04.276  render           | Saved: './previews/exploded-assembly.png'
+00:06.451  render           | Saved: './previews/lid-top.png'
+00:07.711  render           | Saved: './previews/lid-underside.png'
 BlenderMCP addon registered
 BlenderMCP addon unregistered
 Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:31:22)

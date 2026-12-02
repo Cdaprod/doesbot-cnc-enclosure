@@ -1,5 +1,5 @@
 {
-  "input": "/Users/davidcannan/Documents/Codex/2026-11-09/files-mentioned-by-the-user-codex/outputs/V005_Recovery/agent1_freecad/V24_Mechanical_Reconciliation/doesbot-cnc-enclosure-v24-completion/exports/reinforced.stl",
+  "input": "./exports/reinforced.stl",
   "vertex_handling": "exact coordinate weld",
   "faces": 47680,
   "vertices": 23842,
