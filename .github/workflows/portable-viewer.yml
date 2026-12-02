@@ -47,7 +47,16 @@ jobs:
               assert entries[filename].get('base64') or entries[filename].get('ref'), (
                   f'{filename} omitted: {entries[filename].get("unavailable_reason")}'
               )
-          print('Offline viewer includes the authoritative top and bottom meshes.')
+          for filename in ('previews/closed-assembly.png', 'previews/exploded-assembly.png',
+                           'previews/lid-top.png', 'previews/lid-underside.png'):
+              assert filename in entries, f'Missing indexed reference image: {filename}'
+              assert entries[filename].get('base64') or entries[filename].get('ref'), (
+                  f'{filename} omitted: {entries[filename].get("unavailable_reason")}'
+              )
+          assert 'viewer-nav viewer-prev' in html and 'viewer-nav viewer-next' in html
+          assert 'viewer-fullscreen-fallback' in html
+          assert 'dxfSvg(source)' in html
+          print('Offline viewer includes top/bottom meshes, all four images, and navigation bundle.')
           PY
       - name: Commit generated standalone HTML only when changed
         run: |
