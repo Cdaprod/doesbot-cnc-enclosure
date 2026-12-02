@@ -1,0 +1,23 @@
+{
+  "input": "/Users/davidcannan/Documents/Codex/2026-11-09/files-mentioned-by-the-user-codex/outputs/V005_Recovery/agent1_freecad/V24_Mechanical_Reconciliation/doesbot-cnc-enclosure-v24-completion/exports/doesbot-original.stl",
+  "vertex_handling": "exact coordinate weld",
+  "faces": 47680,
+  "vertices": 23842,
+  "components": 1,
+  "watertight": true,
+  "winding_consistent": true,
+  "positive_volume": true,
+  "volume_mm3": 34327.02590441704,
+  "edge_incidence_not_two": 0,
+  "boundary_edges": 0,
+  "zero_area_faces": 0,
+  "min_area_mm2": 0.5,
+  "minimum_edge_mm": 1.0,
+  "cgal_self_intersection_face_pairs": 0,
+  "self_intersection_face_pairs": [],
+  "elapsed_s": 0.3547259168699384,
+  "limitations": [
+    "CGAL checks geometry represented in this file; it does not establish physical clearance or manufacturing fit.",
+    "Tiny features and near-zero edges may collapse in float32 formats; validate every exported format separately."
+  ]
+}

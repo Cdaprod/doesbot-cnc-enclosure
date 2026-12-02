@@ -1,0 +1,77 @@
+[
+  {
+    "object": "Scaled_R03_Header2x10",
+    "PCB_common_mm3": 4.484674799999987,
+    "classification": "provisional housing envelope intersects simplified board; R02 source starts Z0; other body starts Z1.60 vs board Z1.64. No physical datum supports relocation."
+  },
+  {
+    "object": "Scaled_R07_Header2x8",
+    "PCB_common_mm3": 3.473424599999995,
+    "classification": "provisional housing envelope intersects simplified board; R02 source starts Z0; other body starts Z1.60 vs board Z1.64. No physical datum supports relocation."
+  },
+  {
+    "object": "Scaled_R02_Pins2x4",
+    "PCB_common_mm3": 1.4890292799999973,
+    "classification": "provisional housing envelope intersects simplified board; R02 source starts Z0; other body starts Z1.60 vs board Z1.64. No physical datum supports relocation."
+  },
+  {
+    "object": "Scaled_R02_OfflineShroud",
+    "PCB_common_mm3": 185.281624,
+    "classification": "provisional housing envelope intersects simplified board; R02 source starts Z0; other body starts Z1.60 vs board Z1.64. No physical datum supports relocation."
+  },
+  {
+    "object": "Scaled_R06_Motor1",
+    "PCB_common_mm3": 2.3388694999999773,
+    "classification": "provisional housing envelope intersects simplified board; R02 source starts Z0; other body starts Z1.60 vs board Z1.64. No physical datum supports relocation."
+  },
+  {
+    "object": "Scaled_R06_Motor2",
+    "PCB_common_mm3": 2.338869499999976,
+    "classification": "provisional housing envelope intersects simplified board; R02 source starts Z0; other body starts Z1.60 vs board Z1.64. No physical datum supports relocation."
+  },
+  {
+    "object": "Scaled_R06_Motor3",
+    "PCB_common_mm3": 2.3388694999999764,
+    "classification": "provisional housing envelope intersects simplified board; R02 source starts Z0; other body starts Z1.60 vs board Z1.64. No physical datum supports relocation."
+  },
+  {
+    "object": "Scaled_R06_Motor4",
+    "PCB_common_mm3": 2.338869499999976,
+    "classification": "provisional housing envelope intersects simplified board; R02 source starts Z0; other body starts Z1.60 vs board Z1.64. No physical datum supports relocation."
+  },
+  {
+    "object": "Scaled_R06_Motor5",
+    "PCB_common_mm3": 2.338869499999976,
+    "classification": "provisional housing envelope intersects simplified board; R02 source starts Z0; other body starts Z1.60 vs board Z1.64. No physical datum supports relocation."
+  },
+  {
+    "object": "Scaled_R08_Blue3",
+    "PCB_common_mm3": 5.581032500000013,
+    "classification": "provisional housing envelope intersects simplified board; R02 source starts Z0; other body starts Z1.60 vs board Z1.64. No physical datum supports relocation."
+  },
+  {
+    "object": "Scaled_R08_Blue2A",
+    "PCB_common_mm3": 3.8379155000000105,
+    "classification": "provisional housing envelope intersects simplified board; R02 source starts Z0; other body starts Z1.60 vs board Z1.64. No physical datum supports relocation."
+  },
+  {
+    "object": "Scaled_R08_Blue2B",
+    "PCB_common_mm3": 3.7308820000000096,
+    "classification": "provisional housing envelope intersects simplified board; R02 source starts Z0; other body starts Z1.60 vs board Z1.64. No physical datum supports relocation."
+  },
+  {
+    "object": "Scaled_R08_Green2",
+    "PCB_common_mm3": 3.058100000000011,
+    "classification": "provisional housing envelope intersects simplified board; R02 source starts Z0; other body starts Z1.60 vs board Z1.64. No physical datum supports relocation."
+  },
+  {
+    "object": "Scaled_R01_USB_B",
+    "PCB_common_mm3": 7.326919099999981,
+    "classification": "provisional housing envelope intersects simplified board; R02 source starts Z0; other body starts Z1.60 vs board Z1.64. No physical datum supports relocation."
+  },
+  {
+    "object": "Scaled_R11_Reset",
+    "PCB_common_mm3": 0.7168851628686734,
+    "classification": "provisional housing envelope intersects simplified board; R02 source starts Z0; other body starts Z1.60 vs board Z1.64. No physical datum supports relocation."
+  }
+]

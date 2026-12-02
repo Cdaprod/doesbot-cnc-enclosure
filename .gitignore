@@ -1,0 +1,8 @@
+# FreeCAD autosaves / backups
+*.FCBak
+*.FCStd1
+*.FCStd2
+.DS_Store
+__pycache__/
+*.py[cod]
+*.blend1

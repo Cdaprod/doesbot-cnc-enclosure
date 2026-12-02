@@ -1,0 +1,8 @@
+{
+  "mating_nominal_XY_allowance_mm": 0.2,
+  "section_profile_chord_error_mm": 0.005,
+  "R07_air_clearance": "inherited near-contact about .001 mm; unresolved functional clearance",
+  "R02_missing_datum": "housing underside seating elevation relative to PCB top Z1.64",
+  "R04_missing_geometry": "installed hardware reference",
+  "R01_R11_functional_access": "not fully validated"
+}

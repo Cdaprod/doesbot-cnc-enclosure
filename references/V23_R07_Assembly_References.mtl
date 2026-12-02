@@ -1,0 +1,6 @@
+newmtl enclosure_bottom
+Kd 0.18 0.22 0.27
+newmtl pcb
+Kd 0.11 0.34 0.23
+newmtl component
+Kd 0.77 0.59 0.25

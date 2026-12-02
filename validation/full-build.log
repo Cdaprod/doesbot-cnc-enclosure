@@ -1,0 +1,37 @@
+{"mating_allowance_mm": 0.2, "radial_XY_allowance": true, "band_z_mm": [0, 1.5], "datum": "PCB XY Z-up; existing identity registration; base roof band relieved around lid profile", "base_lid_common_mm3": 0.0, "removed_volume_mm3": 634.2391010232313, "components": 1, "physical_fit": "unverified provisional PLA 0.4mm-nozzle preset; printer/profile not inspected"}
+{"seed": 20261110, "cells": 30, "historical_V23_identity": "not established; standalone shell variant only"}
+{"seed": 20261110, "cells": 55, "historical_V23_identity": "not established; standalone shell variant only"}
+{"seed": 20261110, "cells": 90, "historical_V23_identity": "not established; standalone shell variant only"}
+{"seed": 20261110, "cells": 55, "historical_V23_identity": "not established; standalone shell variant only"}
+{"lid_base_overlap_mm3": 0.0, "lid_PCB_overlap_mm3": 0.0, "base_PCB_overlap_mm3": 0.0, "mating_allowance_mm": 0.2, "allowance_profile_chord_tolerance_mm": 0.005, "component_physical_fit": "unverified; see component-PCB.json"}
+lid 3MF roundtrip exact vertices 216507 433106
+base 3MF roundtrip exact vertices 2658 5312
+bl_ext.blender_org.CAD_Sketcher:{INFO}: Logging into: /var/folders/pr/6z22z3yj5h5cx53wb7ws_cvh0000gn/T/bl_ext.blender_org.CAD_Sketcher-davidcannan.log
+bl_ext.blender_org.CAD_Sketcher.handlers:{DEBUG}: Append <save_pre> builtin handlers: 
+  - write_addon_version
+bl_ext.blender_org.CAD_Sketcher.handlers:{DEBUG}: Append <load_post> builtin handlers: 
+  - on_load_post
+bl_ext.blender_org.CAD_Sketcher.handlers:{DEBUG}: Append <depsgraph_update_post> builtin handlers: 
+  - on_depsgraph_update
+bl_ext.blender_org.CAD_Sketcher.handlers:{DEBUG}: Append <frame_change_post> builtin handlers: 
+  - on_frame_change
+bl_ext.blender_org.CAD_Sketcher.handlers:{DEBUG}: Append <undo_post> builtin handlers: 
+  - on_undo_redo
+bl_ext.blender_org.CAD_Sketcher.handlers:{DEBUG}: Append <redo_post> builtin handlers: 
+  - on_undo_redo
+/Users/davidcannan/Documents/Codex/2026-11-09/files-mentioned-by-the-user-codex/outputs/V005_Recovery/agent1_freecad/V24_Mechanical_Reconciliation/doesbot-cnc-enclosure-v24-completion/scripts/render.py:16: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  scene.world.use_nodes=True
+/Users/davidcannan/Documents/Codex/2026-11-09/files-mentioned-by-the-user-codex/outputs/V005_Recovery/agent1_freecad/V24_Mechanical_Reconciliation/doesbot-cnc-enclosure-v24-completion/scripts/render.py:23: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(name); m.diffuse_color=(*color,alpha); m.use_nodes=True
+00:02.751  render           | Saved: '/Users/davidcannan/Documents/Codex/2026-11-09/files-mentioned-by-the-user-codex/outputs/V005_Recovery/agent1_freecad/V24_Mechanical_Reconciliation/doesbot-cnc-enclosure-v24-completion/previews/closed-assembly.png'
+00:04.276  render           | Saved: '/Users/davidcannan/Documents/Codex/2026-11-09/files-mentioned-by-the-user-codex/outputs/V005_Recovery/agent1_freecad/V24_Mechanical_Reconciliation/doesbot-cnc-enclosure-v24-completion/previews/exploded-assembly.png'
+00:06.451  render           | Saved: '/Users/davidcannan/Documents/Codex/2026-11-09/files-mentioned-by-the-user-codex/outputs/V005_Recovery/agent1_freecad/V24_Mechanical_Reconciliation/doesbot-cnc-enclosure-v24-completion/previews/lid-top.png'
+00:07.711  render           | Saved: '/Users/davidcannan/Documents/Codex/2026-11-09/files-mentioned-by-the-user-codex/outputs/V005_Recovery/agent1_freecad/V24_Mechanical_Reconciliation/doesbot-cnc-enclosure-v24-completion/previews/lid-underside.png'
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:31:22)
+Timer 'STL Import' took 80.75 ms
+OBJ import of 'assembly.obj' took 13.72 ms
+Timer 'STL Import' took 1.03 ms
+
+Blender quit

@@ -1,0 +1,8 @@
+{
+  "base_rebuild_byte_identical": true,
+  "hashes": [
+    "9642bb2fd7640137661e107cd8473642f25f44a31b6c98295b9e193302ff05a0",
+    "9642bb2fd7640137661e107cd8473642f25f44a31b6c98295b9e193302ff05a0"
+  ],
+  "note": "canonical vertex/face ordering; exact V23 regeneration not claimed"
+}

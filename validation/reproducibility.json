@@ -1,0 +1,22 @@
+[
+  {
+    "preset": "coarse-facets.yaml",
+    "repeat_sha256": "b04b444af42118cc4b2c3b7dff576b32627b642f0de5fe485c02c08d9ae6ee8c",
+    "identical": true
+  },
+  {
+    "preset": "reinforced.yaml",
+    "repeat_sha256": "0d558d8191a569b162f291118f36aa0e586081d362e7dc66f194628f791db26f",
+    "identical": true
+  },
+  {
+    "preset": "doesbot-original.yaml",
+    "repeat_sha256": "f2556c925b45d0718141af1b9f7f1ee24f90eb0c72075f8d1e0e74cd0293a72e",
+    "identical": true
+  },
+  {
+    "preset": "fine-facets.yaml",
+    "repeat_sha256": "1684c0dfb8e268b353e3880a8af698b87aaeac973fd3a99cfa8df7502539f453",
+    "identical": true
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "lid_base_overlap_mm3": 0.0,
+  "lid_PCB_overlap_mm3": 0.0,
+  "base_PCB_overlap_mm3": 0.0,
+  "mating_allowance_mm": 0.2,
+  "allowance_profile_chord_tolerance_mm": 0.005,
+  "component_physical_fit": "unverified; see component-PCB.json"
+}

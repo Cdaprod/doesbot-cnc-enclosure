@@ -1,0 +1,87 @@
+{
+  "status": "Computational CAD review candidate; physical fit and print acceptance open",
+  "reloaded_exports": {
+    "lid": {
+      "file": "exports/doesbot_enclosure_top.stl",
+      "sha256": "cde40fa7f35c751b66fc17eb0af0882e994b0c7aa6b8cf74444247758514d324",
+      "facets": 433106,
+      "vertices_exact_weld": 216507,
+      "components": 1,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 40913.77966399806,
+      "positive_volume": true,
+      "zero_area_faces": 0,
+      "bbox_mm": [
+        [
+          -65.0,
+          -45.474998474121094,
+          0.0
+        ],
+        [
+          65.0,
+          45.474998474121094,
+          21.739999771118164
+        ]
+      ]
+    },
+    "base": {
+      "file": "exports/doesbot_enclosure_bottom.stl",
+      "sha256": "9642bb2fd7640137661e107cd8473642f25f44a31b6c98295b9e193302ff05a0",
+      "facets": 5312,
+      "vertices_exact_weld": 2658,
+      "components": 1,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 50140.64981009,
+      "positive_volume": true,
+      "zero_area_faces": 0,
+      "bbox_mm": [
+        [
+          -66.66666412353516,
+          -47.602500915527344,
+          -12.0
+        ],
+        [
+          66.66666412353516,
+          47.602500915527344,
+          1.5
+        ]
+      ]
+    },
+    "stencil": {
+      "file": "exports/doesbot_enclosure_bottom_stencil.stl",
+      "sha256": "5a6dfba184e0a86fde87f043672c924757dff6a526794a174f02268696604421",
+      "facets": 1596,
+      "vertices_exact_weld": 792,
+      "components": 1,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 4280.526481816612,
+      "positive_volume": true,
+      "zero_area_faces": 0,
+      "bbox_mm": [
+        [
+          -62.5,
+          -43.275001525878906,
+          0.0
+        ],
+        [
+          62.5,
+          43.275001525878906,
+          0.4000000059604645
+        ]
+      ]
+    },
+    "3mf": {
+      "top_zip_ok": true,
+      "bottom_zip_ok": true,
+      "model_xml_parses": true
+    }
+  },
+  "CGAL_independent_validation": "accepted source V24 CGAL results remain applicable to top and bottom because output SHA-256 matches byte-for-byte; see validation/lid-topology.json and base-topology.json",
+  "STEP": "Not produced: organic lid and matching relieved base are meshes; full-mesh BRep conversion intentionally avoided",
+  "mating_frame": "PCB XY, Z up; identity placement retained",
+  "stencil_thickness_mm": 0.4,
+  "stencil_source": "Part::Common of PCB_Notched_Body and 0.40 mm box; single valid solid in FreeCAD"
+}

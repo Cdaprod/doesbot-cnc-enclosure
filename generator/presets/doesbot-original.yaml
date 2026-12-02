@@ -1,0 +1,13 @@
+border_mm: 7.0
+cells: 55
+grid:
+- 131
+- 91
+mating_allowance_mm: 0.2
+perimeter_fade_mm: 4.0
+relief_mm: 1.8
+seed: 20261110
+size_mm:
+- 130
+- 90
+thickness_mm: 2.0

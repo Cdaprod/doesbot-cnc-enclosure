@@ -1,0 +1,11 @@
+{
+  "status": "not validated across R01\u2013R11",
+  "standalone_shell_design_minimum_mm": {
+    "original": 2.0,
+    "fine": 2.0,
+    "coarse": 2.0,
+    "reinforced": 2.8
+  },
+  "doesbot_lid_minimum_mm": null,
+  "reason": "Organic V23 surface requires a region-aware thickness assessment; no global minimum inferred from envelope or mesh validity."
+}

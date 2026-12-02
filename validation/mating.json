@@ -1,0 +1,13 @@
+{
+  "mating_allowance_mm": 0.2,
+  "radial_XY_allowance": true,
+  "band_z_mm": [
+    0,
+    1.5
+  ],
+  "datum": "PCB XY Z-up; existing identity registration; base roof band relieved around lid profile",
+  "base_lid_common_mm3": 0.0,
+  "removed_volume_mm3": 634.2391010232313,
+  "components": 1,
+  "physical_fit": "unverified provisional PLA 0.4mm-nozzle preset; printer/profile not inspected"
+}
