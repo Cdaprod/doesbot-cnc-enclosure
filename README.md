@@ -49,3 +49,10 @@ The saved document was reopened through FreeCAD MCP after consolidation. The mas
 The V24 candidate passes the supplied computational mesh checks. It is **not** a production or physical-fit acceptance: the R02 OfflineShroud underside datum is missing, fourteen small component-to-PCB intersections remain classification-dependent, R07's roughly 0.001 mm sampled gap is not proven functional clearance, and full connector access, wall thickness, cable/screw access, physical fit, and print validation remain open. See [`validation/acceptance.md`](validation/acceptance.md) and [`docs/provenance.md`](docs/provenance.md).
 
 The recovered historical surface preset uses seed `20261110`, 55 cells, and 1.8 mm relief. Exact reconstruction of the V23 exterior from those parameters has not been demonstrated.
+
+## Related projects
+
+- [ESP32-C3 CNC bridge](https://github.com/Cdaprod/esp32-c3-cnc-bridge) — controller/bridge hardware; its V010 UART daughterboard is a separate subproject.
+- [LOLIN S2 Mini CNC MPG pendant](https://github.com/Cdaprod/lolin-s2-mini-cnc-mpg-pendant-controller) — separate pendant firmware and hardware.
+- [Procedural Voronoi Mesh](https://github.com/Cdaprod/procedural-voronoi-mesh) — reusable seeded geometry generator.
+- [CAD toolbox](https://github.com/Cdaprod/cad-toolbox) — general CAD workflows; historical Doesbot examples there are not authoritative enclosure exports.

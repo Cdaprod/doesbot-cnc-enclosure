@@ -10,12 +10,12 @@ The stencil is an editable Part Common of the PCB solid and a 0.40 mm envelope. 
 
 ## Repositories and revision relationships
 
-- `Cdaprod/esp32-c3-cnc-bridge` contains historical Doesbot hardware/CAD material and a newer V010 ESP32-S3 UART daughterboard fit-test subproject. V010 is not the main CNC controller enclosure and its placement is not merged here.
-- `Cdaprod/lolin-s2-mini-cnc-mpg-pendant-controller` is the separate MPG pendant project; it is not an enclosure source.
-- `Cdaprod/procedural-voronoi-mesh` contains the reusable deterministic surface generator and historical Doesbot example, not the authoritative enclosure assembly.
-- `Projects/cad-toolbox` contains older Doesbot OpenSCAD exports and is explicitly non-authoritative for this geometry.
+- [`Cdaprod/esp32-c3-cnc-bridge`](https://github.com/Cdaprod/esp32-c3-cnc-bridge) contains historical Doesbot hardware/CAD material and a newer V010 ESP32-S3 UART daughterboard fit-test subproject. V010 is not the main CNC controller enclosure and its placement is not merged here.
+- [`Cdaprod/lolin-s2-mini-cnc-mpg-pendant-controller`](https://github.com/Cdaprod/lolin-s2-mini-cnc-mpg-pendant-controller) is the separate MPG pendant project; it is not an enclosure source.
+- [`Cdaprod/procedural-voronoi-mesh`](https://github.com/Cdaprod/procedural-voronoi-mesh) contains the reusable deterministic surface generator and historical Doesbot example, not the authoritative enclosure assembly.
+- [`Cdaprod/cad-toolbox`](https://github.com/Cdaprod/cad-toolbox) contains older Doesbot OpenSCAD exports and is explicitly non-authoritative for this geometry.
 
-Original workspaces and backups have been left in place. This repository stores the selected V24 checkpoint and stable working filename; it does not replace historical source files.
+The permanent synchronized local project is `/Users/davidcannan/Projects/doesbot-cnc-enclosure`. Original workspaces and backups have been left in place. This repository stores the selected V24 checkpoint and stable working filename; it does not replace historical source files.
 
 ## Export limits and validation
 

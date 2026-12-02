@@ -1,16 +1,31 @@
 {
-  "status": "Computational CAD review candidate; physical fit and print acceptance open",
-  "reloaded_exports": {
-    "lid": {
+  "status": "Computationally verified review candidate; physical fit and manufacturing acceptance remain open",
+  "authoritative_document": {
+    "path": "cad/doesbot_enclosure.FCStd",
+    "sha256": "99bfb2503cfdc699ff99ce7ff8544a5af0d134fdbc87a2ac448a484ecdbb99d1",
+    "reopen": "verified with FreeCAD MCP 1.1.1",
+    "master_sketch": {
+      "elements": 231,
+      "constraints": 784,
+      "expressions": 164,
+      "fully_constrained": true
+    },
+    "assembly_component_links": 87,
+    "lid_link_target": "Generated_Cover_Review",
+    "base_link_target": "V24_Base_Relief",
+    "PCB_lid_base_placement": "all identity; existing registration preserved"
+  },
+  "outputs": {
+    "top": {
       "file": "exports/doesbot_enclosure_top.stl",
-      "sha256": "cde40fa7f35c751b66fc17eb0af0882e994b0c7aa6b8cf74444247758514d324",
+      "sha256": "e45a1def12053b76600f1557918f2f903f7822fbb0863ff278f61ad347c1ae07",
       "facets": 433106,
       "vertices_exact_weld": 216507,
-      "components": 1,
+      "connected_components": 1,
       "watertight": true,
       "winding_consistent": true,
-      "volume_mm3": 40913.77966399806,
       "positive_volume": true,
+      "volume_mm3": 40913.77966399806,
       "zero_area_faces": 0,
       "bbox_mm": [
         [
@@ -23,18 +38,19 @@
           45.474998474121094,
           21.739999771118164
         ]
-      ]
+      ],
+      "triangle_coordinate_set_matches_source_CGAL_mesh": true
     },
-    "base": {
+    "bottom": {
       "file": "exports/doesbot_enclosure_bottom.stl",
-      "sha256": "9642bb2fd7640137661e107cd8473642f25f44a31b6c98295b9e193302ff05a0",
+      "sha256": "d8db7a59e37f549853846db88ecf8e7d02b5ae3cd5c81bbd27df9d5e6679c5fc",
       "facets": 5312,
       "vertices_exact_weld": 2658,
-      "components": 1,
+      "connected_components": 1,
       "watertight": true,
       "winding_consistent": true,
-      "volume_mm3": 50140.64981009,
       "positive_volume": true,
+      "volume_mm3": 50140.649810089984,
       "zero_area_faces": 0,
       "bbox_mm": [
         [
@@ -47,18 +63,19 @@
           47.602500915527344,
           1.5
         ]
-      ]
+      ],
+      "triangle_coordinate_set_matches_source_CGAL_mesh": true
     },
     "stencil": {
       "file": "exports/doesbot_enclosure_bottom_stencil.stl",
-      "sha256": "5a6dfba184e0a86fde87f043672c924757dff6a526794a174f02268696604421",
+      "sha256": "9243af5906ce229a943caf49387f0a53268953553b1b2534db74a317eec4160e",
       "facets": 1596,
       "vertices_exact_weld": 792,
-      "components": 1,
+      "connected_components": 1,
       "watertight": true,
       "winding_consistent": true,
-      "volume_mm3": 4280.526481816612,
       "positive_volume": true,
+      "volume_mm3": 4280.526481816612,
       "zero_area_faces": 0,
       "bbox_mm": [
         [
@@ -71,17 +88,30 @@
           43.275001525878906,
           0.4000000059604645
         ]
-      ]
+      ],
+      "triangle_coordinate_set_matches_source_CGAL_mesh": null
     },
-    "3mf": {
-      "top_zip_ok": true,
-      "bottom_zip_ok": true,
-      "model_xml_parses": true
-    }
+    "3mf_model_xml": "both valid ZIPs; 3D model XML parses"
   },
-  "CGAL_independent_validation": "accepted source V24 CGAL results remain applicable to top and bottom because output SHA-256 matches byte-for-byte; see validation/lid-topology.json and base-topology.json",
-  "STEP": "Not produced: organic lid and matching relieved base are meshes; full-mesh BRep conversion intentionally avoided",
-  "mating_frame": "PCB XY, Z up; identity placement retained",
-  "stencil_thickness_mm": 0.4,
-  "stencil_source": "Part::Common of PCB_Notched_Body and 0.40 mm box; single valid solid in FreeCAD"
+  "inherited_independent_CGAL": "0 self-intersection pairs, 0 zero-area triangles for the baseline top and bottom; exact unordered triangle-coordinate sets of re-exported STL match those validated meshes",
+  "stencil": {
+    "design_thickness_mm": 0.4,
+    "FreeCAD_shape": "valid one-solid Part Common sourced from PCB_Notched_Body",
+    "physical_status": "provisional lightweight printable stencil; not test-printed"
+  },
+  "STEP": {
+    "status": "not exported",
+    "reason": "top and matching relieved base are meshes; full triangle-to-BRep conversion is intentionally avoided"
+  },
+  "unresolved": {
+    "R02_OfflineShroud_PCB_intersection_mm3": 185.281624,
+    "R02_missing_physical_datum": "OfflineShroud housing underside seating height relative to PCB top Z=1.64 mm",
+    "other_component_PCB_intersections": 14,
+    "R07_sampled_gap_mm": 0.001,
+    "R07_gap": "near-contact, not validated functional clearance",
+    "R01_R11": "complete functional access/flush validation remains open; R04 installed component reference absent",
+    "wall_thickness_screw_cable_access": "not fully verified",
+    "physical_fit_and_print": "not performed",
+    "historical_Voronoi_exact_V23_reconstruction": false
+  }
 }
